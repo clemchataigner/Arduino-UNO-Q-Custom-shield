@@ -11,7 +11,10 @@ Ceci est un shield custom pour Arduino uno. Les pins ont été redirigés pour q
 
 ## Présentation
 
-La création de ce shield intervient dans le cadre d'un projet de BUT3 - Mesures Physiques. Dans ce projet visant à améliorer une réplique 1:4 du rover persévérence, mon équipe à été amenée à utiliser une carte Arduino UNO Q. Hors le shield officiel de SeedStudio comporte des pins redondant sur tout ses ports. Il a donc été nécessaire de modifer le shield officiel pour l'adapter au projet. 
+La création de ce shield intervient dans le cadre d'un projet de BUT3 - Mesures Physiques. 
+Dans ce projet visant à améliorer une réplique 1:4 du rover persévérence, mon équipe à été amenée à utiliser une carte Arduino UNO Q.
+Hors le shield officiel de SeedStudio comporte des pins redondant sur tout ses ports. 
+Il a donc été nécessaire de modifer le shield officiel pour l'adapter au projet. 
 
 ## Caractéristiques
 
