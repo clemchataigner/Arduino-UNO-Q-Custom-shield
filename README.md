@@ -7,7 +7,15 @@ Ceci est un shield custom pour Arduino uno. Les pins ont été redirigés pour q
 - 3 ports sont IIC 
 - 1 port soir UART
 
-![Aperçu de la carte](images/apercu.png)
+## Aperçu carte
+
+Version Simple :
+![Dessus](images/GEII_dessus.png)
+![Dessous](images/GEII_dessous.png)
+
+Version GEII :
+![Dessus](images/VS_dessus.png)
+![Dessous](images/VS_dessous.png)
 
 ## Présentation
 
