@@ -1,0 +1,7024 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "470f4101-bf2e-49d3-a330-88885eff4a18")
+	(paper "User" 300.1264 217.3224)
+	(lib_symbols
+		(symbol "Base Shield v2-eagle-import:ARDUINO-38P"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Base Shield v2:ARDUINO-38P"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ARDUINO-38P_1_0"
+				(polyline
+					(pts
+						(xy -33.02 25.4) (xy 33.02 25.4)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -33.02 -25.4) (xy -33.02 25.4)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 25.4) (xy 33.02 -25.4)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 33.02 -25.4) (xy -33.02 -25.4)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional inverted_clock
+					(at 19.05 30.48 270)
+					(length 5.08)
+					(name "PD0/D0/RX"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 16.51 30.48 270)
+					(length 5.08)
+					(name "PD1/D1/TX"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 13.97 30.48 270)
+					(length 5.08)
+					(name "PD2/D2/INT0"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 30.48 270)
+					(length 5.08)
+					(name "PD3/D3/INT1/PWM"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 8.89 30.48 270)
+					(length 5.08)
+					(name "PD4/D4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 6.35 30.48 270)
+					(length 5.08)
+					(name "PD5/D5/PWM"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 3.81 30.48 270)
+					(length 5.08)
+					(name "PD6/D6/PWM"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 1.27 30.48 270)
+					(length 5.08)
+					(name "PD7/D7"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted_clock
+					(at -3.81 30.48 270)
+					(length 5.08)
+					(name "PB0/D8"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -6.35 30.48 270)
+					(length 5.08)
+					(name "PB1/D9/PWM"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -8.89 30.48 270)
+					(length 5.08)
+					(name "PB2/D10/SS/PWM"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -11.43 30.48 270)
+					(length 5.08)
+					(name "PB3/D11/MOSI/PWM"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -13.97 30.48 270)
+					(length 5.08)
+					(name "PB4/D12/MISO"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -16.51 30.48 270)
+					(length 5.08)
+					(name "PB5/D13/SCK"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -19.05 30.48 270)
+					(length 5.08)
+					(name "GND@0"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -21.59 30.48 270)
+					(length 5.08)
+					(name "AREF"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -24.13 30.48 270)
+					(length 5.08)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -26.67 30.48 270)
+					(length 5.08)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted_clock
+					(at 6.35 -30.48 90)
+					(length 5.08)
+					(name "PC0/AD0/D14"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 8.89 -30.48 90)
+					(length 5.08)
+					(name "PC1/AD1/D15"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 -30.48 90)
+					(length 5.08)
+					(name "PC2/AD2/D16"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 13.97 -30.48 90)
+					(length 5.08)
+					(name "PC3/AD3/D17"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 16.51 -30.48 90)
+					(length 5.08)
+					(name "PC4/AD4/D18/SDA"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 19.05 -30.48 90)
+					(length 5.08)
+					(name "PC5/AD5/D19/SCL"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -3.81 -30.48 90)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -6.35 -30.48 90)
+					(length 5.08)
+					(name "GND@1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -8.89 -30.48 90)
+					(length 5.08)
+					(name "GND@2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -11.43 -30.48 90)
+					(length 5.08)
+					(name "5V"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -13.97 -30.48 90)
+					(length 5.08)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -16.51 -30.48 90)
+					(length 5.08)
+					(name "RESET"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -19.05 -30.48 90)
+					(length 5.08)
+					(name "ADC7"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted_clock
+					(at -21.59 -30.48 90)
+					(length 5.08)
+					(name "ADC6"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 38.1 6.35 180)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 38.1 3.81 180)
+					(length 5.08)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 38.1 1.27 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 38.1 -1.27 180)
+					(length 5.08)
+					(name "RST"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 38.1 -3.81 180)
+					(length 5.08)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 38.1 -6.35 180)
+					(length 5.08)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Base Shield v2-eagle-import:GND_POWER"
+			(power global)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -1.905 -3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 0.8128 0.6908)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_POWER_1_0"
+				(polyline
+					(pts
+						(xy -1.27 -0.635) (xy 0 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.27) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3175 -1.905) (xy 0.3175 -1.905)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.635) (xy 1.27 -0.635)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "GND"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Base Shield v2-eagle-import:LED-3MM"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Base Shield v2:LED-2P-2.54-3MM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED-3MM_1_0"
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -1.143 2.413)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.143 2.413) (xy -0.508 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.143 2.413) (xy 0.889 4.445)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.778) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 1.778) (xy 1.524 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.889 4.445) (xy 0.127 4.318)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.889 4.445) (xy 0.762 3.683)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 3.81) (xy 0.762 3.683)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 3.81) (xy 1.397 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "K"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Base Shield v2-eagle-import:PAD-MARK"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "P"
+				(at -1.27 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.8128 0.6908)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Base Shield v2:ROUND-MARK-1.0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PAD-MARK_1_0"
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Base Shield v2-eagle-import:R-0603"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at -3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Base Shield v2:R0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R-0603_1_0"
+				(polyline
+					(pts
+						(xy -1.27 0.508) (xy 1.27 0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.508) (xy -1.27 0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0.508) (xy 1.27 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.508) (xy -1.27 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Base Shield v2-eagle-import:SWITCH-2CH-6P'90D'"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at -3.81 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at -3.81 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Base Shield v2:6P-2CH-2.5-9.1X3.5X3.2H-90D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SWITCH-2CH-6P'90D'_1_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -2.54 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 2.54) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 2.54) (xy -2.54 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy -3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -3.81) (xy -3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 3.81) (xy -1.27 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 3.81) (xy 2.54 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -3.81 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27) (xy -1.27 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -3.81 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy -3.81 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -2.54 -3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 2.54 -3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 3.81) (xy 1.27 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 3.81) (xy 3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.27) (xy 1.27 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -3.81) (xy -2.54 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -3.81) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 3.81) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy 2.54 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -2.54) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -2.54) (xy 3.81 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -3.81) (xy 2.54 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional line
+					(at -6.35 2.54 0)
+					(length 2.54)
+					(name "CH1A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "CH1A"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "CH1B"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "CH1B"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 6.35 2.54 180)
+					(length 2.54)
+					(name "CH2A"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "CH2A"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 6.35 -2.54 180)
+					(length 2.54)
+					(name "CH2B"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "CH2B"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at -6.35 0 0)
+					(length 5.08)
+					(name "COM1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "COM1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted_clock
+					(at 6.35 0 180)
+					(length 5.08)
+					(name "COM2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "COM2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Base Shield v2-eagle-import:TWIG-4P-2.0'90D'"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -1.27 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.54 -3.81 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Base Shield v2:4P-2.0-90D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TWIG-4P-2.0'90D'_1_0"
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -1.27 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy 3.81 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -5.08) (xy -1.27 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional inverted_clock
+					(at -3.81 3.81 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at -3.81 1.27 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at -3.81 -1.27 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at -3.81 -3.81 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -1.27 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" ""
+				(at 2.54 -3.81 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.0795)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "Base Shield v2:4P-2.0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TWIG-4P-2.0-2.0_1_0"
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -1.27 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy 3.81 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -5.08) (xy -1.27 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin bidirectional inverted_clock
+					(at -3.81 3.81 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at -3.81 1.27 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at -3.81 -1.27 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at -3.81 -3.81 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.524 1.524)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "A1"
+		(exclude_from_sim no)
+		(at 146.558 75.692 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "101f6f76-b750-4fb1-b396-de90fd76f379")
+	)
+	(text "MD"
+		(exclude_from_sim no)
+		(at 227.584 54.102 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b9f6263-ea85-4cbd-9118-ef553717d59c")
+	)
+	(text "MG"
+		(exclude_from_sim no)
+		(at 161.798 53.848 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "324767ae-ec54-472f-b9ba-ac2b19263a23")
+	)
+	(text "UART"
+		(exclude_from_sim no)
+		(at 169.926 96.012 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a300b2f-281f-44c2-aacc-cef99579ca3a")
+	)
+	(text "US-AR1"
+		(exclude_from_sim no)
+		(at 128.27 54.102 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "4dc81965-167c-4a6e-8bb9-01b095df8703")
+	)
+	(text "ARG"
+		(exclude_from_sim no)
+		(at 144.526 53.848 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "57d17444-139b-4545-8333-b06c741ab918")
+	)
+	(text "IIC"
+		(exclude_from_sim no)
+		(at 128.778 96.012 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "69600a84-ddec-4d08-99f2-2b79235a7cf4")
+	)
+	(text "AVD"
+		(exclude_from_sim no)
+		(at 242.062 54.356 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "878cd951-12fb-4a74-aa60-c5c6af89a9e1")
+	)
+	(text "IIC"
+		(exclude_from_sim no)
+		(at 148.59 95.758 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "a937ce21-a5cf-43ca-b4a3-145fe10ec27c")
+	)
+	(text "ARD"
+		(exclude_from_sim no)
+		(at 211.074 54.102 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5069683-b054-4380-8901-9626d0ce69ee")
+	)
+	(text "US-AV1"
+		(exclude_from_sim no)
+		(at 180.594 75.692 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "caa45061-cf56-4638-813b-7978c290ffd3")
+	)
+	(text "US-AR2"
+		(exclude_from_sim no)
+		(at 194.564 53.848 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdef1c2e-cd9b-48eb-ae82-5ff4d91dcfe2")
+	)
+	(text "AVG"
+		(exclude_from_sim no)
+		(at 178.308 53.848 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1c38d20-afaa-4a02-971e-964e6f2b85ad")
+	)
+	(text "US-AV2"
+		(exclude_from_sim no)
+		(at 163.068 75.692 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "d8ae73b2-78fa-4c5e-8b79-99031d257b2c")
+	)
+	(text "D20/D21"
+		(exclude_from_sim no)
+		(at 190.5 96.266 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "db00538d-2b26-4ca5-bb5c-02d841b59c72")
+	)
+	(text "A0"
+		(exclude_from_sim no)
+		(at 128.524 75.692 0)
+		(effects
+			(font
+				(size 1.27 1.0795)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed859922-a63a-45ca-9c12-faaf4f670687")
+	)
+	(junction
+		(at 146.05 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44d9ffff-8f40-4d20-8d54-71b34b202277")
+	)
+	(junction
+		(at 146.05 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7856505b-5214-4ba0-addd-cece481f3db5")
+	)
+	(junction
+		(at 44.45 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95dd9d59-1f82-444e-b41b-56ce9dd67b6a")
+	)
+	(junction
+		(at 92.71 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be27c423-489e-4b53-bf53-73fb26464b6d")
+	)
+	(junction
+		(at 146.05 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eb94b0e8-6fd7-4f38-810f-d9a85485849c")
+	)
+	(no_connect
+		(at 153.67 68.58)
+		(uuid "e24a0bc3-e6c5-4c9a-89f1-28fc4bf39f09")
+	)
+	(wire
+		(pts
+			(xy 92.71 154.94) (xy 92.71 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "03e887f4-c285-4a07-9eae-055a0552aafd")
+	)
+	(wire
+		(pts
+			(xy 187.96 63.5) (xy 193.04 63.5)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "04455578-193e-45da-b37e-237d0e2e8a0c")
+	)
+	(wire
+		(pts
+			(xy 46.99 40.64) (xy 46.99 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "083fadd0-5745-4de6-a68d-1a7b72f705af")
+	)
+	(wire
+		(pts
+			(xy 135.89 66.04) (xy 140.97 66.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0a04bd1f-ed80-4d21-89fa-452cbcc75859")
+	)
+	(wire
+		(pts
+			(xy 250.19 44.45) (xy 255.27 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0aae3314-26fc-40a8-96aa-888ac5c1dfb0")
+	)
+	(wire
+		(pts
+			(xy 185.42 49.53) (xy 190.5 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0c3a8a40-26c4-46f9-8c8c-81e90d5a3147")
+	)
+	(wire
+		(pts
+			(xy 153.67 66.04) (xy 158.75 66.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "0cddeb7c-0b5a-4fcd-8061-fed7646b08a6")
+	)
+	(wire
+		(pts
+			(xy 201.93 49.53) (xy 207.01 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1422ae4a-2529-463d-8d6e-43f58f51e772")
+	)
+	(wire
+		(pts
+			(xy 156.21 88.9) (xy 161.29 88.9)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1547403c-e829-4e46-b06a-aaf044eee904")
+	)
+	(wire
+		(pts
+			(xy 152.4 41.91) (xy 157.48 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "17b62dd7-8f65-4784-9676-eb664372ea24")
+	)
+	(wire
+		(pts
+			(xy 146.05 149.86) (xy 137.16 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1b140fa8-5838-4247-8709-54d869cc6526")
+	)
+	(wire
+		(pts
+			(xy 64.77 40.64) (xy 64.77 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "1ec279ed-e2c3-4057-8e20-04d607e6c49d")
+	)
+	(wire
+		(pts
+			(xy 135.89 71.12) (xy 140.97 71.12)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "24227636-7994-4a38-b828-9e58df202735")
+	)
+	(wire
+		(pts
+			(xy 67.31 101.6) (xy 67.31 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2755224b-460c-468a-bede-af9952403e00")
+	)
+	(wire
+		(pts
+			(xy 201.93 46.99) (xy 207.01 46.99)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "2906588d-62e3-4268-b7a5-8e94147b0d5d")
+	)
+	(wire
+		(pts
+			(xy 44.45 152.4) (xy 41.91 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "299ebf83-abef-43fe-a7ba-795712fa3915")
+	)
+	(wire
+		(pts
+			(xy 234.95 41.91) (xy 240.03 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "29c7bf80-d1c0-4f3e-af9b-e8247f41e689")
+	)
+	(wire
+		(pts
+			(xy 170.18 68.58) (xy 175.26 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "31786714-c14f-4bd5-abca-09cda8dcb930")
+	)
+	(wire
+		(pts
+			(xy 201.93 44.45) (xy 207.01 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "37e1a22f-1b7e-470c-82fa-a5c28e930afd")
+	)
+	(wire
+		(pts
+			(xy 135.89 41.91) (xy 140.97 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3e4cf60b-29cc-4e05-8bea-52164ed7a61d")
+	)
+	(wire
+		(pts
+			(xy 198.12 91.44) (xy 203.2 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "3ea49d6a-2dd1-453b-b7dd-de4bd8cd439f")
+	)
+	(wire
+		(pts
+			(xy 250.19 46.99) (xy 255.27 46.99)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "41af5692-29c2-4087-b043-2cc6981d48ad")
+	)
+	(wire
+		(pts
+			(xy 185.42 46.99) (xy 190.5 46.99)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4461268d-ba60-426b-8e14-e238ebe7846d")
+	)
+	(wire
+		(pts
+			(xy 152.4 44.45) (xy 157.48 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "47375f0f-6c79-4545-b885-d04923933ec7")
+	)
+	(wire
+		(pts
+			(xy 90.17 111.76) (xy 92.71 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "484fa023-c893-4cf4-aaa4-e3bcd4854a32")
+	)
+	(wire
+		(pts
+			(xy 92.71 113.03) (xy 95.25 113.03)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4a1d8368-e220-42a1-9136-5050f57dc602")
+	)
+	(wire
+		(pts
+			(xy 135.89 44.45) (xy 140.97 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4a6301a7-5d19-4f2d-851a-6daeb06284e4")
+	)
+	(wire
+		(pts
+			(xy 218.44 41.91) (xy 223.52 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4b3a2108-e2f6-473c-b07d-63360f52bd0d")
+	)
+	(wire
+		(pts
+			(xy 185.42 44.45) (xy 190.5 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4dc64d54-1866-4e46-a4fc-909e3272f16b")
+	)
+	(wire
+		(pts
+			(xy 146.05 154.94) (xy 158.75 154.94)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "4eb85947-6ec4-4a82-9222-7049f6ddbf95")
+	)
+	(wire
+		(pts
+			(xy 77.47 101.6) (xy 77.47 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "51730ec2-8c2f-4a1b-b15d-372c017c1942")
+	)
+	(wire
+		(pts
+			(xy 90.17 40.64) (xy 90.17 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5361d6b3-e003-47c0-abbe-6eb700de3f66")
+	)
+	(wire
+		(pts
+			(xy 168.91 41.91) (xy 173.99 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "56139020-9c42-4161-aa23-4cfac6de6871")
+	)
+	(wire
+		(pts
+			(xy 177.8 86.36) (xy 182.88 86.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5750b88f-37fc-4b4f-8b2c-9fa581876c5e")
+	)
+	(wire
+		(pts
+			(xy 146.05 149.86) (xy 158.75 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5a471809-8fbb-42c2-93d8-d2033675b7de")
+	)
+	(wire
+		(pts
+			(xy 59.69 101.6) (xy 59.69 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5e139958-01df-491c-9aad-a3bcb628d502")
+	)
+	(wire
+		(pts
+			(xy 44.45 152.4) (xy 44.45 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "5edc2384-0e26-4457-a114-7a63e55ac4a1")
+	)
+	(wire
+		(pts
+			(xy 57.15 152.4) (xy 54.61 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6463db35-df4f-42a8-adb0-331c5c3e813d")
+	)
+	(wire
+		(pts
+			(xy 156.21 83.82) (xy 161.29 83.82)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "662ec854-2c27-48c0-9f2e-eef6c59627bb")
+	)
+	(wire
+		(pts
+			(xy 218.44 44.45) (xy 223.52 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "683f5ead-3a8c-4012-84b2-74db16ffb468")
+	)
+	(wire
+		(pts
+			(xy 153.67 63.5) (xy 158.75 63.5)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6bf0278b-492b-4b20-bf22-7bd1ac8709fe")
+	)
+	(wire
+		(pts
+			(xy 177.8 88.9) (xy 182.88 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6da19dc8-81ce-447c-b310-0058e1e1fd9d")
+	)
+	(wire
+		(pts
+			(xy 250.19 41.91) (xy 255.27 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6de7ce2d-507e-4e23-8871-0dad7cbbed75")
+	)
+	(wire
+		(pts
+			(xy 234.95 44.45) (xy 240.03 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6f613004-ec07-4db1-88b4-5bb970ab43c3")
+	)
+	(wire
+		(pts
+			(xy 54.61 101.6) (xy 54.61 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "6fc79e5a-efc5-436c-9c15-50250f070c31")
+	)
+	(wire
+		(pts
+			(xy 234.95 46.99) (xy 240.03 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "702d0047-9bc2-4d8e-95d3-31a445f02d13")
+	)
+	(wire
+		(pts
+			(xy 52.07 40.64) (xy 52.07 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "70ebf70e-e85a-4121-83de-1a372bba5bcf")
+	)
+	(wire
+		(pts
+			(xy 218.44 46.99) (xy 223.52 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71cf918a-71de-49a8-80c1-3ee7c94c25cb")
+	)
+	(wire
+		(pts
+			(xy 135.89 46.99) (xy 140.97 46.99)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "732af5d8-b312-4ded-8b06-ed1b0fbc5d7f")
+	)
+	(wire
+		(pts
+			(xy 135.89 68.58) (xy 140.97 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "734ec53d-2a3f-48e6-bf9e-5b278122d164")
+	)
+	(wire
+		(pts
+			(xy 52.07 101.6) (xy 52.07 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "739449dc-8cd3-43f6-8e3a-1c993c047994")
+	)
+	(wire
+		(pts
+			(xy 92.71 111.76) (xy 92.71 113.03)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "74d7dd34-aa19-48f5-8000-903848014bf4")
+	)
+	(wire
+		(pts
+			(xy 177.8 83.82) (xy 182.88 83.82)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7738c0e3-8b74-43c1-b905-93ae2a3e1d7b")
+	)
+	(wire
+		(pts
+			(xy 185.42 41.91) (xy 190.5 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7be98fa2-c7f5-4511-9a51-8ccf322c76e0")
+	)
+	(wire
+		(pts
+			(xy 135.89 91.44) (xy 140.97 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7d538b99-39b5-4f94-bf8a-218dc9254286")
+	)
+	(wire
+		(pts
+			(xy 49.53 40.64) (xy 49.53 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7dc06419-0874-4c2a-921e-8c0dde699f78")
+	)
+	(wire
+		(pts
+			(xy 44.45 147.32) (xy 46.99 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7dee82f8-0f8f-4c05-8247-6fecebd66ee8")
+	)
+	(wire
+		(pts
+			(xy 77.47 40.64) (xy 77.47 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7f11be9e-453d-42d3-84de-60d0ce44dcbf")
+	)
+	(wire
+		(pts
+			(xy 90.17 101.6) (xy 90.17 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7f304c71-6a0e-4395-b546-16bf73cbdd78")
+	)
+	(wire
+		(pts
+			(xy 198.12 86.36) (xy 203.2 86.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "80523b04-3916-494c-8625-31ebbe46c1cf")
+	)
+	(wire
+		(pts
+			(xy 135.89 63.5) (xy 140.97 63.5)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8331ab10-2f7e-4761-a4c1-a70f30eb7121")
+	)
+	(wire
+		(pts
+			(xy 187.96 68.58) (xy 193.04 68.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "877d6ddc-e93e-4feb-acd4-61f656cfaf62")
+	)
+	(wire
+		(pts
+			(xy 87.63 40.64) (xy 87.63 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "878b638f-e50f-491c-afb3-7c60a46330d3")
+	)
+	(wire
+		(pts
+			(xy 62.23 40.64) (xy 62.23 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8a1a3c96-724d-4c47-894e-cdbb08fbbcd3")
+	)
+	(wire
+		(pts
+			(xy 187.96 66.04) (xy 193.04 66.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8a2b9d2d-178b-4bf1-a8f3-8d9c8cf59595")
+	)
+	(wire
+		(pts
+			(xy 57.15 101.6) (xy 57.15 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "90d8badb-2a21-4089-bf8d-e0de28fc89a2")
+	)
+	(wire
+		(pts
+			(xy 95.25 113.03) (xy 95.25 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "913c5a52-38ed-49ed-a936-96a2556f1c13")
+	)
+	(wire
+		(pts
+			(xy 57.15 40.64) (xy 57.15 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "933e74ac-62a3-4728-b35b-5bff332536f6")
+	)
+	(wire
+		(pts
+			(xy 82.55 113.03) (xy 85.09 113.03)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "936bda9e-845a-45ca-90d2-7c629fc5c8ed")
+	)
+	(wire
+		(pts
+			(xy 87.63 111.76) (xy 85.09 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "937d5278-7912-40ea-98da-d00202eea1bb")
+	)
+	(wire
+		(pts
+			(xy 156.21 91.44) (xy 161.29 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "962786d8-6fed-4260-90a6-c9982e0c76ce")
+	)
+	(wire
+		(pts
+			(xy 91.44 147.32) (xy 92.71 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "97bd9395-039b-4afc-96ca-989cb7d0e1dc")
+	)
+	(wire
+		(pts
+			(xy 135.89 49.53) (xy 140.97 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "98e5b56d-da45-4b68-8793-cd8b42190f5b")
+	)
+	(wire
+		(pts
+			(xy 62.23 101.6) (xy 62.23 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9a392fc4-4213-4fed-b875-4dbec35470f6")
+	)
+	(wire
+		(pts
+			(xy 168.91 44.45) (xy 173.99 44.45)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9c22f603-90ab-4103-86a2-d0c35f987836")
+	)
+	(wire
+		(pts
+			(xy 82.55 113.03) (xy 82.55 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9d0c0095-b1c0-4b51-aaee-4098b96c73c2")
+	)
+	(wire
+		(pts
+			(xy 82.55 111.76) (xy 80.01 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9e9db253-d02c-4460-9ad6-c66ff060b79f")
+	)
+	(wire
+		(pts
+			(xy 198.12 83.82) (xy 203.2 83.82)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "9eb9b101-4b88-4e4a-be1f-56607a22edb1")
+	)
+	(wire
+		(pts
+			(xy 133.35 154.94) (xy 146.05 154.94)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a18b2da3-28c2-42e3-b2c7-e47ae868118a")
+	)
+	(wire
+		(pts
+			(xy 152.4 46.99) (xy 157.48 46.99)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a3da6d19-949d-4212-a2ba-ccf75810d99c")
+	)
+	(wire
+		(pts
+			(xy 158.75 152.4) (xy 146.05 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a5498f64-780b-4947-a7ae-6c91c2399d3d")
+	)
+	(wire
+		(pts
+			(xy 135.89 83.82) (xy 140.97 83.82)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a845f195-e780-4cd3-80c0-b92abcf24b0d")
+	)
+	(wire
+		(pts
+			(xy 85.09 40.64) (xy 85.09 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "af71936d-3d89-427f-8c0d-ac8985d76d67")
+	)
+	(wire
+		(pts
+			(xy 146.05 152.4) (xy 127 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b1782543-85bc-44af-a682-0c164688ce47")
+	)
+	(wire
+		(pts
+			(xy 46.99 152.4) (xy 44.45 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b4d7a53b-c100-4104-946d-fbb1a2f18482")
+	)
+	(wire
+		(pts
+			(xy 170.18 63.5) (xy 175.26 63.5)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "b8794858-c8b8-42a0-b8bb-95dddb60090b")
+	)
+	(wire
+		(pts
+			(xy 82.55 101.6) (xy 82.55 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "bba20f3b-8a1d-4f5d-9e4e-79b53bf6a82b")
+	)
+	(wire
+		(pts
+			(xy 67.31 40.64) (xy 67.31 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "bc5e8635-7ed8-4058-a06c-233a1b017725")
+	)
+	(wire
+		(pts
+			(xy 201.93 41.91) (xy 207.01 41.91)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c0785922-5fe7-4ef8-977e-d17cc81345be")
+	)
+	(wire
+		(pts
+			(xy 168.91 49.53) (xy 173.99 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c61caa8e-e391-462a-ba3e-8d5b7caa4ce1")
+	)
+	(wire
+		(pts
+			(xy 135.89 88.9) (xy 140.97 88.9)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "c9f34080-29fe-4ea0-8c31-2b8c9aae3ea2")
+	)
+	(wire
+		(pts
+			(xy 234.95 49.53) (xy 240.03 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "cf3d52cb-10ec-42de-9106-96d5ab519a42")
+	)
+	(wire
+		(pts
+			(xy 177.8 91.44) (xy 182.88 91.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d03dc1f1-96a7-40d5-b87b-79999a5da847")
+	)
+	(wire
+		(pts
+			(xy 218.44 49.53) (xy 223.52 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d0dc2c73-4255-4f3b-be6c-b403ea925215")
+	)
+	(wire
+		(pts
+			(xy 135.89 86.36) (xy 140.97 86.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d212e66d-499f-4345-8663-1f84628afa39")
+	)
+	(wire
+		(pts
+			(xy 64.77 101.6) (xy 64.77 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "d90b4961-a709-4ba8-8646-d72789b973a6")
+	)
+	(wire
+		(pts
+			(xy 170.18 71.12) (xy 175.26 71.12)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "dc7c52b9-e209-4f43-996e-eef2cf6d0528")
+	)
+	(wire
+		(pts
+			(xy 198.12 88.9) (xy 203.2 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1d8ef59-68d3-4e00-ba0b-c5cc77b76d0e")
+	)
+	(wire
+		(pts
+			(xy 156.21 86.36) (xy 161.29 86.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e425c051-7a03-4130-88a3-72eab81ca237")
+	)
+	(wire
+		(pts
+			(xy 95.25 111.76) (xy 97.79 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e516af11-eb81-41d6-bc3b-340fb4a82b51")
+	)
+	(wire
+		(pts
+			(xy 72.39 40.64) (xy 72.39 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e53c3700-d4e3-4971-990b-aa20144426ec")
+	)
+	(wire
+		(pts
+			(xy 80.01 101.6) (xy 80.01 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e6b30111-309c-461e-a678-1e5cb54ee9f0")
+	)
+	(wire
+		(pts
+			(xy 153.67 71.12) (xy 158.75 71.12)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e85a0021-9cea-46db-88ca-77f9c14966ea")
+	)
+	(wire
+		(pts
+			(xy 74.93 40.64) (xy 74.93 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "e9e2d697-c4ef-4241-9d8d-b09984ed79f9")
+	)
+	(wire
+		(pts
+			(xy 85.09 111.76) (xy 85.09 113.03)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ea2868ed-880b-4245-b771-22ea81d52189")
+	)
+	(wire
+		(pts
+			(xy 152.4 49.53) (xy 157.48 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ebc57b5a-999c-46f1-b3e1-ca4aa5977bad")
+	)
+	(wire
+		(pts
+			(xy 168.91 46.99) (xy 173.99 46.99)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "ef749460-0d29-4075-a4cd-6c9ee34d6be2")
+	)
+	(wire
+		(pts
+			(xy 82.55 40.64) (xy 82.55 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f0bbce11-b2d8-462f-80b0-850530e16942")
+	)
+	(wire
+		(pts
+			(xy 87.63 101.6) (xy 87.63 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f29e4c99-0f1b-4f5c-b770-c149da9b75ca")
+	)
+	(wire
+		(pts
+			(xy 64.77 152.4) (xy 92.71 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f2dc71de-c1a8-4707-962d-37dd292af6fa")
+	)
+	(wire
+		(pts
+			(xy 59.69 40.64) (xy 59.69 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f34848cc-aad5-45ba-8ef0-7a9587420894")
+	)
+	(wire
+		(pts
+			(xy 187.96 71.12) (xy 193.04 71.12)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f3d4af76-60de-4c94-9a3f-b9432573f51f")
+	)
+	(wire
+		(pts
+			(xy 170.18 66.04) (xy 175.26 66.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f41265a6-ae9f-4584-ad4d-87968597711c")
+	)
+	(wire
+		(pts
+			(xy 80.01 40.64) (xy 80.01 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "f870bcb5-cb21-4523-82a7-b69d64187ea6")
+	)
+	(wire
+		(pts
+			(xy 54.61 40.64) (xy 54.61 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fa2ac69e-06c1-439c-9923-57e86e2be6bf")
+	)
+	(wire
+		(pts
+			(xy 44.45 40.64) (xy 44.45 34.29)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fa70ccc4-5282-4608-98e4-667ded9dd595")
+	)
+	(wire
+		(pts
+			(xy 85.09 101.6) (xy 85.09 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fb6511b1-8225-4c5b-aa7f-4c16b1249e07")
+	)
+	(wire
+		(pts
+			(xy 92.71 152.4) (xy 92.71 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fbe7209b-cd0e-45df-8b46-f0fd3607a180")
+	)
+	(wire
+		(pts
+			(xy 250.19 49.53) (xy 255.27 49.53)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "fea99a64-3c61-4b87-b828-6b53754028f6")
+	)
+	(label "D21"
+		(at 189.23 71.12 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "029b9ce9-9679-48d8-97ae-8b9d8730aea9")
+	)
+	(label "VCC"
+		(at 137.16 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "032ca465-32d2-4fba-a2d4-9475cbe255a7")
+	)
+	(label "D10"
+		(at 62.23 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "0438c1b1-9adb-4a7e-9240-448d155751ad")
+	)
+	(label "GND"
+		(at 236.22 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "0504d3ff-3e7c-4267-89f2-3bf6aaeec300")
+	)
+	(label "D12"
+		(at 57.15 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "07db026c-b62a-4666-924a-ac0c2c44ad70")
+	)
+	(label "D3"
+		(at 82.55 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "07f86fc4-8f39-4985-b1cf-edfcfd0aedd6")
+	)
+	(label "GND"
+		(at 251.46 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "09a48372-2ba0-4fc6-8318-48ff3b715a6d")
+	)
+	(label "GND"
+		(at 137.16 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "0c2b6d55-e42d-44c3-823e-0296d6e16fda")
+	)
+	(label "D11"
+		(at 170.18 46.99 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "0dfd547e-e1a6-4877-9ba6-e119f427f391")
+	)
+	(label "D16"
+		(at 82.55 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "112b9c41-bae3-499d-9598-5470a0928e70")
+	)
+	(label "D6"
+		(at 153.67 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "128756dc-4ae9-4da8-a47d-bfc002b59626")
+	)
+	(label "VCC"
+		(at 219.71 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "17a4f089-29fa-4391-942e-6cb66e950b06")
+	)
+	(label "VCC"
+		(at 186.69 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "189d6019-b63e-45ef-87be-ca8658d69052")
+	)
+	(label "A0"
+		(at 137.16 71.12 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "198c1670-cad3-4969-aa0d-72e6d1643271")
+	)
+	(label "SDA"
+		(at 200.66 88.9 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ce4adfb-9cc8-4c83-97fe-27a9039a1caf")
+	)
+	(label "VCC"
+		(at 137.16 66.04 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f0ab37e-06ed-4fb2-9154-f23c4815592e")
+	)
+	(label "GND"
+		(at 64.77 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f9c0116-de04-4cf3-b0cd-46096d580e49")
+	)
+	(label "D7"
+		(at 72.39 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "3499090d-a973-4a6e-a582-e5f6734b1518")
+	)
+	(label "GND"
+		(at 179.07 83.82 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "378b4900-f6a7-4742-9e68-2e8a118abb58")
+	)
+	(label "5V"
+		(at 59.69 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "3985e0bc-c42a-495a-b18d-d1d9eea4670a")
+	)
+	(label "A1"
+		(at 80.01 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "39ec86b6-8510-4159-84c8-9da8bff937c5")
+	)
+	(label "D11"
+		(at 59.69 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c93c78a-1d03-44cb-9a12-b148d7ef0048")
+	)
+	(label "D9"
+		(at 236.22 46.99 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cab1526-4a5c-4af1-90e6-5e161408a380")
+	)
+	(label "IOREF"
+		(at 52.07 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "3fa04bbf-a2e8-4ab9-98a1-4991a5d12963")
+	)
+	(label "VCC"
+		(at 236.22 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "411f4c69-becc-48f6-9856-8a231acbb399")
+	)
+	(label "A1"
+		(at 137.16 68.58 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "43bc2e4a-db1e-4086-8b56-8441de2998cf")
+	)
+	(label "D4"
+		(at 219.71 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "452e1c30-f7ba-4c78-ad73-efcafe6e46a3")
+	)
+	(label "D2"
+		(at 203.2 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "45dd0d33-ca04-4916-aa24-876e3327deaa")
+	)
+	(label "D17"
+		(at 251.3376 46.99 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "4726f815-5772-483a-90a2-ff57e6bd32c4")
+	)
+	(label "VCC"
+		(at 199.39 86.36 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "486bd3d4-3f73-46d4-b872-2eeceede869c")
+	)
+	(label "GND"
+		(at 137.16 83.82 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "49f28353-1790-42fb-a153-24d7c648e38d")
+	)
+	(label "D17"
+		(at 85.09 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "4bdc7779-db3a-419d-9095-8d1cac660e88")
+	)
+	(label "SDA"
+		(at 137.16 88.9 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c92da72-1163-49f8-bb00-1feb4afbeb06")
+	)
+	(label "GND"
+		(at 171.45 63.5 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "4cd025f3-8c39-40f2-a2ba-d30606197ddb")
+	)
+	(label "VCC"
+		(at 203.2 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f80b786-e8d1-4948-81e0-434a212c010f")
+	)
+	(label "A0"
+		(at 77.47 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "535d2172-4bde-400d-9740-70f25b53bebf")
+	)
+	(label "SCL"
+		(at 157.48 91.44 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "537fde0e-2907-40c2-8e64-46511d48d695")
+	)
+	(label "GND"
+		(at 92.71 154.94 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "5cbef805-b8d2-4e2b-8deb-b06d874e5774")
+	)
+	(label "VCC"
+		(at 153.67 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "6812a90e-8101-4d19-8f4f-98c28f848051")
+	)
+	(label "SDA"
+		(at 80.01 111.76 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "6838ba62-87ad-4aaf-ab5a-250e25ee64d4")
+	)
+	(label "SCL"
+		(at 137.16 91.44 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "6859fed6-ea0c-482e-a73c-5c9ed0352070")
+	)
+	(label "GND"
+		(at 62.23 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "6edb1df3-a39a-4756-9946-ee549546fa6f")
+	)
+	(label "GND"
+		(at 154.94 63.5 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "73dd9c4b-e1d2-4c78-bd9a-e9d8afcab590")
+	)
+	(label "VCC"
+		(at 171.45 66.04 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a37d1f5-f2dd-4409-9126-278f4825d159")
+	)
+	(label "VCC"
+		(at 170.18 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a5ded68-c479-40aa-962a-b9fc98d4d3c7")
+	)
+	(label "D20"
+		(at 46.99 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c5184f9-70a5-4955-a1f5-c923893cc8b8")
+	)
+	(label "D13"
+		(at 54.61 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d8f913b-bf14-41a0-a4ca-5217e0303fa7")
+	)
+	(label "D6"
+		(at 74.93 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e5a66dd-832f-4ac5-b86d-3e2ef37188ac")
+	)
+	(label "D9"
+		(at 64.77 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "8670d30d-287d-4a66-8f8c-c00a80a9b886")
+	)
+	(label "D3"
+		(at 137.16 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "8948ec84-5730-476d-abdc-f63f50aa22dd")
+	)
+	(label "A1"
+		(at 154.94 71.12 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a28327e-e91d-4455-9931-e2e1b28e75aa")
+	)
+	(label "D12"
+		(at 186.7351 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f0f3994-9958-4eec-b97c-ab466a70fbc1")
+	)
+	(label "GND"
+		(at 186.69 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "940b6c29-3616-424a-bdf4-7467d5fc816f")
+	)
+	(label "RST"
+		(at 54.61 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "96dcc65d-6e4d-4482-a3da-80911b7b8851")
+	)
+	(label "GND"
+		(at 153.67 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fcc223b-f3b9-4e2d-b1ad-9f3d34e7242d")
+	)
+	(label "3V3"
+		(at 137.16 149.86 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0a8304a-50be-4cf8-8988-8e061d6dae7f")
+	)
+	(label "D2"
+		(at 85.09 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4cee66d-6b58-4043-9a61-ac8647b8b6ac")
+	)
+	(label "A4"
+		(at 87.63 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "a588028f-8763-42b4-a6a2-d0dc92d7d27d")
+	)
+	(label "A5"
+		(at 90.17 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "a82d56eb-e933-44da-acba-9db03acc0f54")
+	)
+	(label "D10"
+		(at 170.18 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8f9771d-43b9-48d3-b8ed-e36712c28f11")
+	)
+	(label "VCC"
+		(at 137.16 152.4 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "afab57ad-450f-48dd-bf1a-72ed4ddb57dc")
+	)
+	(label "VCC"
+		(at 137.16 86.36 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4150eae-e36c-4fc9-9a60-f156122bb4fd")
+	)
+	(label "VCC"
+		(at 179.07 86.36 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4262af1-d4a3-4dce-b5ff-f7c652dda677")
+	)
+	(label "GND"
+		(at 199.39 83.82 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "b462b522-babf-4ad8-a88d-70e4018a9bbd")
+	)
+	(label "5V"
+		(at 137.16 154.94 0)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4a40744-6b81-4f7a-93ef-7117cc27fd05")
+	)
+	(label "VCC"
+		(at 189.23 66.04 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "b610d716-b0c7-43c9-9851-d3413198f044")
+	)
+	(label "SCL"
+		(at 200.66 91.44 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6d25aea-95a3-4d78-8887-92a8f4952b2f")
+	)
+	(label "D0"
+		(at 179.07 91.44 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8c27aae-3627-4c64-bf08-97fea0509bf9")
+	)
+	(label "VCC"
+		(at 44.45 149.86 180)
+		(effects
+			(font
+				(size 1.2446 1.2446)
+			)
+			(justify right bottom)
+		)
+		(uuid "bb90b52e-62aa-445f-bb13-74f1f3638c31")
+	)
+	(label "D13"
+		(at 186.69 46.99 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd7cc532-2486-4097-8d58-5de30edec2d8")
+	)
+	(label "VCC"
+		(at 157.48 86.36 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "be936e2c-d1df-4d16-adc5-7fa523a018cc")
+	)
+	(label "GND"
+		(at 170.18 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "bef5e00c-596f-4ddd-a405-1b6305cc6d08")
+	)
+	(label "AREF"
+		(at 49.53 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0209456-8908-4d48-83f8-be12e7a03544")
+	)
+	(label "D8"
+		(at 67.31 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "c499fdf7-3768-47b3-8be2-a407c2399aac")
+	)
+	(label "D21"
+		(at 44.45 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "c687548b-23df-4ad8-b7e8-c1ea9c558d75")
+	)
+	(label "GND"
+		(at 189.23 63.5 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "c736174f-b901-4076-b83a-261df0457f14")
+	)
+	(label "SDA"
+		(at 157.48 88.9 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7559510-d3db-44fe-810c-c13e55fa0e68")
+	)
+	(label "D16"
+		(at 251.46 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "c796b219-35ad-46cd-a22f-125fa21d75b8")
+	)
+	(label "D4"
+		(at 80.01 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce67c3da-1dd7-4410-8905-b1c55a38b9c4")
+	)
+	(label "D1"
+		(at 179.07 88.9 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0e700f1-d643-4f4f-b082-8ab550e22a6a")
+	)
+	(label "D5"
+		(at 219.71 46.99 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "d806d2fe-2ae8-4b1e-ac47-98388006d397")
+	)
+	(label "GND"
+		(at 219.71 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9921fd9-314a-48f0-b348-c264b59452b2")
+	)
+	(label "GND"
+		(at 137.16 63.5 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "da2fe03f-8040-43b0-8ec5-43d39192494c")
+	)
+	(label "VCC"
+		(at 154.94 66.04 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "de15d642-409a-43a3-9ebb-e84c07872394")
+	)
+	(label "GND"
+		(at 52.07 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "e1032a10-be8f-4ba0-ad88-691f78b161f6")
+	)
+	(label "D5"
+		(at 77.47 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5c03ac0-6311-4dce-abaa-92b9008967e2")
+	)
+	(label "SCL"
+		(at 96.52 111.76 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9cecf29-c6f6-42da-b606-a095231f5a1f")
+	)
+	(label "VCC"
+		(at 251.46 44.45 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecc58981-2e5a-41ee-bcb2-3d09afbcad94")
+	)
+	(label "3V3"
+		(at 57.15 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef3343bc-e86a-43af-89b0-ec8719623bb6")
+	)
+	(label "D1"
+		(at 87.63 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2539e32-e365-417d-8e17-3478e90b50a8")
+	)
+	(label "VIN"
+		(at 67.31 106.68 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2dbfdbf-2913-4feb-9e12-5305aa0e0ba5")
+	)
+	(label "D7"
+		(at 153.67 46.99 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "f43a92af-f662-4d9d-b10d-6801f2cc0d80")
+	)
+	(label "D8"
+		(at 236.22 49.53 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "f86b0940-fb31-4724-bf99-3db9e6006719")
+	)
+	(label "D0"
+		(at 90.17 39.37 90)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9965957-88ef-4131-9962-675a117f9bed")
+	)
+	(label "D20"
+		(at 171.45 71.12 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb3ae915-6734-4493-998c-73990d4aee61")
+	)
+	(label "GND"
+		(at 157.48 83.82 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc9d61ac-99e5-46c2-afff-49370968c045")
+	)
+	(label "GND"
+		(at 203.2 41.91 0)
+		(effects
+			(font
+				(size 0.889 0.889)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd2ac41b-2126-4aa0-9ebc-fcd3c1385b42")
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 194.31 87.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21e3dd70-59a1-467c-80bc-7540e5903926")
+		(property "Reference" "J16"
+			(at 195.58 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IIC"
+			(at 191.77 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 194.31 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44011044-b32a-4f1c-849e-d9a2f52f2d3d")
+		)
+		(pin "3"
+			(uuid "cfd081b2-5dd8-47c5-a43b-e500eb5b3641")
+		)
+		(pin "2"
+			(uuid "aab91fea-7e72-432f-97de-2b815b6700b4")
+		)
+		(pin "4"
+			(uuid "2295d348-3226-40fe-aa76-a628ee4199df")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:PAD-MARK")
+		(at 110.49 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22464673-7a5d-451b-8832-56faa73b303a")
+		(property "Reference" "P6"
+			(at 109.22 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.6908)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "PAD-MARK"
+			(at 110.49 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Base Shield v2:ROUND-MARK-1.0"
+			(at 110.49 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "P6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:GND_POWER")
+		(at 92.71 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2293f0f6-dd1d-48a4-a775-5994a0525baf")
+		(property "Reference" "#U$3"
+			(at 92.71 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_POWER"
+			(at 90.805 158.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.6908)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 92.71 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 92.71 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 92.71 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d3ad14e4-be2a-48f9-85ad-9bbd33c2b5d2")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "#U$3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:SWITCH-2CH-6P'90D'")
+		(at 152.4 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b49e067-92a0-4d93-9a6d-e4fd501f244b")
+		(property "Reference" "SW1"
+			(at 148.59 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SWITCH-2CH-6P'90D'"
+			(at 148.59 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:6P-2CH-2.5-9.1X3.5X3.2H-90D"
+			(at 152.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "CH1A"
+			(uuid "02be7e66-6740-447e-b9ba-32a9fd83e841")
+		)
+		(pin "CH2B"
+			(uuid "7ad51934-c151-4f03-8ef1-bcaafbc5fdd0")
+		)
+		(pin "CH1B"
+			(uuid "1657eb68-003a-477a-80a5-8f296848f6a3")
+		)
+		(pin "CH2A"
+			(uuid "b184cfa3-d3b3-41ef-89d8-e9ee5133f3ef")
+		)
+		(pin "COM2"
+			(uuid "a96f865c-8631-4299-b3c1-bb8fbab1bb5f")
+		)
+		(pin "COM1"
+			(uuid "db9bf4e1-13dd-430a-9fe2-947f4708d425")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 173.99 87.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "38ecdf6d-073f-4a19-92d7-9a89875518a3")
+		(property "Reference" "J15"
+			(at 175.26 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IIC"
+			(at 171.45 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 173.99 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 173.99 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f60ec817-2412-4c16-adb4-60c4ffc632eb")
+		)
+		(pin "3"
+			(uuid "020a5b17-310d-4e97-866b-44351d53b7a0")
+		)
+		(pin "1"
+			(uuid "e34c132c-164f-41c2-856e-53be5a716258")
+		)
+		(pin "4"
+			(uuid "86136c0e-cc54-444f-ac02-bab5a51cdf29")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:ARDUINO-38P")
+		(at 71.12 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39eff31e-3517-400d-aede-3620952d8e16")
+		(property "Reference" "U2"
+			(at 71.12 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DIP Long Blue Female Header"
+			(at 71.12 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Base Shield v2:ARDUINO-38P"
+			(at 71.12 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "30"
+			(uuid "7536e592-b896-4aaa-9c96-a622af3194ea")
+		)
+		(pin "29"
+			(uuid "f36ebb6a-4977-47b2-82c5-8fdd0c2abe64")
+		)
+		(pin "31"
+			(uuid "3894eb8a-f627-4334-8f58-7c05942f1bd7")
+		)
+		(pin "32"
+			(uuid "c825b13b-f24f-4ce5-b1d0-84deb31a979e")
+		)
+		(pin "33"
+			(uuid "acf1ad60-0762-429d-a4f4-27db89989c0c")
+		)
+		(pin "35"
+			(uuid "5a6c5a2c-3fea-475f-ab01-ef1d05763613")
+		)
+		(pin "37"
+			(uuid "db51c333-643d-4254-ad19-0660623a7538")
+		)
+		(pin "34"
+			(uuid "def456dd-180d-41a8-94c8-74884eb9eda9")
+		)
+		(pin "38"
+			(uuid "11308316-e36f-4222-b6a7-c066b5db2593")
+		)
+		(pin "36"
+			(uuid "a45f4d8d-b208-42ac-b368-49b8e815ce73")
+		)
+		(pin "7"
+			(uuid "c64eba48-4a53-47ca-a248-27c8fe0cd37a")
+		)
+		(pin "1"
+			(uuid "4b8d4244-9e86-4c84-9619-4ca404752c9a")
+		)
+		(pin "4"
+			(uuid "68fce09f-3b2b-4dfb-be80-37f12942a7a1")
+		)
+		(pin "2"
+			(uuid "f0efbeeb-98ed-4f63-ac86-1487217a5aa0")
+		)
+		(pin "3"
+			(uuid "5b108387-8225-4b63-a6fe-6e62b5cc85b9")
+		)
+		(pin "5"
+			(uuid "8141f867-2b74-46a1-bea7-1a2e4752849f")
+		)
+		(pin "8"
+			(uuid "59ee6aeb-8856-43d4-94e6-b768d5f53b6c")
+		)
+		(pin "6"
+			(uuid "8aaab9b8-be54-4b2d-bdc1-7bc810df9bba")
+		)
+		(pin "10"
+			(uuid "780d9e6e-1877-485f-bbac-a4a0f7318714")
+		)
+		(pin "11"
+			(uuid "3388888d-959d-42b0-9b0f-5026173ec0af")
+		)
+		(pin "12"
+			(uuid "50da82bf-ba19-4cdb-9c16-41124c111146")
+		)
+		(pin "13"
+			(uuid "8adf62c9-5da3-4003-83ab-7e9984ef8486")
+		)
+		(pin "14"
+			(uuid "64e9453d-5f84-4046-96b0-77e9b6256e5d")
+		)
+		(pin "15"
+			(uuid "eeefe278-e5e6-4778-a5a3-c8f34e7d4842")
+		)
+		(pin "9"
+			(uuid "5cfa8c11-ecc9-4a1b-a89d-50cd2365c4be")
+		)
+		(pin "16"
+			(uuid "34d38c8a-750a-4b93-9bca-67a6591e38f9")
+		)
+		(pin "17"
+			(uuid "4d4a1c1d-624c-4b7c-853f-f97bec7e0076")
+		)
+		(pin "22"
+			(uuid "9558afe7-82e7-4ba4-8838-168d96b6fbe2")
+		)
+		(pin "24"
+			(uuid "9ed4367c-25de-43a6-8565-a933618fb4c7")
+		)
+		(pin "23"
+			(uuid "f8e0de7f-e11c-4f41-a0e1-b5753ba1ebd5")
+		)
+		(pin "25"
+			(uuid "46d00a09-f145-4bff-9a80-7980ec23b992")
+		)
+		(pin "20"
+			(uuid "11dfbedc-fb19-4489-9b1c-5039e7411af4")
+		)
+		(pin "18"
+			(uuid "0821ea47-b5d4-42a5-8809-fa0df8bd16e1")
+		)
+		(pin "26"
+			(uuid "0ec00394-60dc-4580-b914-9124d71527de")
+		)
+		(pin "27"
+			(uuid "c119cad6-2917-4306-a05f-9d38ca0dee9b")
+		)
+		(pin "28"
+			(uuid "37692c2d-9f2a-4cb7-9fc5-716368473ad5")
+		)
+		(pin "19"
+			(uuid "4f571670-53f2-4fba-84bd-748a7073208d")
+		)
+		(pin "21"
+			(uuid "0bdf87d5-f7a2-44f5-9ad7-9b9f14805e19")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 165.1 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ea9fd2b-a289-4830-aa10-caab45571214")
+		(property "Reference" "J3"
+			(at 166.37 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D3"
+			(at 162.56 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 165.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "eb3d8430-140b-48a1-8bd8-44eae53a6f6f")
+		)
+		(pin "1"
+			(uuid "f6d4cb3c-40f5-4d9c-82c5-9f9258d5d9ff")
+		)
+		(pin "2"
+			(uuid "3ec4eef9-5afa-4a90-a6d8-3b27608f10c5")
+		)
+		(pin "4"
+			(uuid "c61455d8-b0c4-4049-8ae6-c013936fd3b0")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:LED-3MM")
+		(at 60.96 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4008fe35-28f5-4a46-b10b-c70e19597ffc")
+		(property "Reference" "PWR0"
+			(at 57.15 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "GREEN"
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:LED-2P-2.54-3MM"
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "K"
+			(uuid "ad8d4cd0-3106-402b-9980-19ba43cd49d9")
+		)
+		(pin "A"
+			(uuid "35a4db34-0f4a-441b-a279-34a110f19950")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "PWR0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0'90D'")
+		(at 184.15 67.31 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4636ecae-c4e0-4901-b084-e3f3465b1053")
+		(property "Reference" "J12"
+			(at 185.42 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "A3"
+			(at 181.61 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 184.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2500e692-6a07-48bf-bf81-c6e204621a22")
+		)
+		(pin "3"
+			(uuid "b424350a-d9da-4ea7-84ab-e4ef74b86c3e")
+		)
+		(pin "2"
+			(uuid "b476373c-0161-47f1-8537-2f030d686c6c")
+		)
+		(pin "4"
+			(uuid "5de9a9f4-c035-4554-b1a5-1226eaa94215")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:PAD-MARK")
+		(at 105.41 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47d3c1eb-1374-4eb2-8893-2ea57d8074ae")
+		(property "Reference" "P4"
+			(at 104.14 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.6908)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "PAD-MARK"
+			(at 105.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Base Shield v2:ROUND-MARK-1.0"
+			(at 105.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 105.41 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "P4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 214.63 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "65d35390-b91c-4b6f-af48-7389caac6615")
+		(property "Reference" "J6"
+			(at 215.9 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D6"
+			(at 212.09 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 214.63 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cd45d60f-35ac-41c3-a82b-9fbcd5fd7771")
+		)
+		(pin "1"
+			(uuid "9d96f978-7272-4aa6-924c-dea5057d804f")
+		)
+		(pin "2"
+			(uuid "dbcb1c59-16d7-47f0-806a-3f6b1bd853a6")
+		)
+		(pin "4"
+			(uuid "4ac26537-1d8f-46f7-b4e9-32a7aace41a0")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 181.61 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "71988011-58ef-4bca-97eb-c9895db2a394")
+		(property "Reference" "J4"
+			(at 182.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D4"
+			(at 179.07 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 181.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "35be85d5-ebb7-4306-b89d-0640a537b016")
+		)
+		(pin "4"
+			(uuid "f568d7fc-1326-4b3b-a08f-ce666884f770")
+		)
+		(pin "1"
+			(uuid "3063d07d-5cf9-481d-933f-b99be8e283e1")
+		)
+		(pin "2"
+			(uuid "46c4cd0e-a122-490d-812d-591cd2f8d2b1")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:PAD-MARK")
+		(at 107.95 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "797f73ca-18cd-4f61-b3a6-a9e983bfa2e9")
+		(property "Reference" "P5"
+			(at 106.68 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.6908)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "PAD-MARK"
+			(at 107.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Base Shield v2:ROUND-MARK-1.0"
+			(at 107.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 107.95 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "P5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 231.14 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d9122a9-f082-4f49-8ea2-f8a60286880d")
+		(property "Reference" "J7"
+			(at 232.41 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D7"
+			(at 228.6 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 231.14 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "9b187741-c195-4773-8688-3dfea198ee7e")
+		)
+		(pin "3"
+			(uuid "feb43a30-777f-4088-b8a1-dd40d71bc74d")
+		)
+		(pin "1"
+			(uuid "1090ece0-8d30-4883-9f4c-7bd5f9f431a8")
+		)
+		(pin "2"
+			(uuid "a319196e-7ac0-46d1-95a9-a18d24a7b927")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 132.08 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8221108-32c7-4ee0-9876-0f1cd396aa51")
+		(property "Reference" "J1"
+			(at 133.35 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D0"
+			(at 129.54 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 132.08 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "303ac3fe-1303-4c1c-8f2c-a18ba023a416")
+		)
+		(pin "1"
+			(uuid "875bf50c-6152-44fa-9b6c-ed9a019a6774")
+		)
+		(pin "2"
+			(uuid "89054698-6a50-444a-a741-35565ae35a48")
+		)
+		(pin "3"
+			(uuid "88e0d3e1-acbc-4a1e-a1e8-3e590ff89b7a")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 132.08 87.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b2138813-b2c6-4034-97c3-70dc6756583e")
+		(property "Reference" "J13"
+			(at 133.35 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IIC"
+			(at 129.54 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 132.08 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "5f35f649-9114-40bb-bb1a-33247db8e4ac")
+		)
+		(pin "4"
+			(uuid "5c5b1e49-5086-48e5-b175-875e083883dc")
+		)
+		(pin "1"
+			(uuid "fc3ff67b-5ea2-41f6-a65f-5b13a54e6846")
+		)
+		(pin "2"
+			(uuid "d17c953a-652f-4525-8ab2-9c5ab98af3a9")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 246.38 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3e53a9c-77c8-4904-aa5e-ab92b849c728")
+		(property "Reference" "J8"
+			(at 247.65 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D8"
+			(at 243.84 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 246.38 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 246.38 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c358686e-c08f-4d1d-8949-c0f71b406118")
+		)
+		(pin "2"
+			(uuid "36bcdb7c-87de-4db2-8bfd-bf55dd6f7186")
+		)
+		(pin "3"
+			(uuid "0987fc6e-efe9-4c60-ac12-70c5ebd6b7ca")
+		)
+		(pin "4"
+			(uuid "a2b93458-a071-4a05-85c3-e198159c278e")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:PAD-MARK")
+		(at 102.87 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b588f048-72b6-43ed-b316-384c5c859c97")
+		(property "Reference" "P3"
+			(at 101.6 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.8128 0.6908)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "PAD-MARK"
+			(at 102.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Base Shield v2:ROUND-MARK-1.0"
+			(at 102.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "P3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 152.4 87.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bca7262a-12b2-434a-88f8-d5190cf439ac")
+		(property "Reference" "J14"
+			(at 153.67 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "IIC"
+			(at 149.86 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 152.4 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4033a050-aed9-4df7-9263-ccae5944a833")
+		)
+		(pin "2"
+			(uuid "1520150e-6711-470e-9f20-57042cc8c855")
+		)
+		(pin "4"
+			(uuid "abc9e201-2c81-45b3-8c1b-4c729d544448")
+		)
+		(pin "3"
+			(uuid "ebac8b5d-9052-4dac-8009-7ac68d9bca20")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 198.12 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c3d37f7f-d71d-44a1-908d-11e436a9dc07")
+		(property "Reference" "J5"
+			(at 199.39 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D5"
+			(at 195.58 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 198.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1974dbb5-f0b5-4178-b174-e6aa361c0122")
+		)
+		(pin "2"
+			(uuid "7602c6e2-7453-41f3-9ff6-1003f076ca2b")
+		)
+		(pin "3"
+			(uuid "3c450547-9d0a-4ef3-af7f-8692947c21f8")
+		)
+		(pin "4"
+			(uuid "643fc5f5-9706-4d64-9399-c5fd86c6e39a")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0'90D'")
+		(at 132.08 67.31 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec321f3b-0aac-4a67-9729-6b85d0ca2ea5")
+		(property "Reference" "J9"
+			(at 133.35 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "A0"
+			(at 129.54 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0-90D"
+			(at 132.08 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e392e223-d531-4580-9b03-018760b693c5")
+		)
+		(pin "3"
+			(uuid "e1ac4948-515a-4c90-bf53-41ff2294c9e8")
+		)
+		(pin "2"
+			(uuid "24f15bf9-c63f-4b07-a521-5e4ac192cd3f")
+		)
+		(pin "4"
+			(uuid "d548f434-03b4-42fd-83e4-f161d42846b3")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0'90D'")
+		(at 166.37 67.31 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3a52695-f84f-45e1-ab05-eb3d336ac192")
+		(property "Reference" "J11"
+			(at 167.64 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "A2"
+			(at 163.83 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 166.37 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 166.37 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "68971dad-afb3-4d48-aabd-f2e776d4a897")
+		)
+		(pin "1"
+			(uuid "cbafe8b5-adba-426c-a650-0148ad80d735")
+		)
+		(pin "2"
+			(uuid "c1e925d9-e4db-4208-a02d-7097a334395c")
+		)
+		(pin "4"
+			(uuid "b7f168b2-0d3b-42ba-bf51-1cd62cd756c0")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0'90D'")
+		(at 149.86 67.31 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb83376c-9c91-431f-887a-89499e9d08bc")
+		(property "Reference" "J10"
+			(at 151.13 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "A1"
+			(at 147.32 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0-90D"
+			(at 149.86 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 149.86 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "bdae03d9-d1cb-4c3b-9c44-2572cdd69ec0")
+		)
+		(pin "2"
+			(uuid "51af64a7-e56b-40ac-94d9-e0213af58966")
+		)
+		(pin "1"
+			(uuid "33546c79-7af2-4276-9bb3-399c74906850")
+		)
+		(pin "4"
+			(uuid "3b6340e9-8ae7-4a6c-996a-6323e23c071b")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:R-0603")
+		(at 50.8 152.4 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdc211fc-d0c8-45fa-aebb-80cbcfb18779")
+		(property "Reference" "R1"
+			(at 46.99 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1k"
+			(at 53.34 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:R0603"
+			(at 50.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e526c8cd-e72a-4fb2-9c93-73e70146f22e")
+		)
+		(pin "2"
+			(uuid "da3da3eb-a393-402a-9bb6-7be6e948fe51")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Base Shield v2-eagle-import:TWIG-4P-2.0-2.0")
+		(at 148.59 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ff977de2-6f42-45a1-91ff-a47e45e95cfb")
+		(property "Reference" "J2"
+			(at 149.86 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "D2"
+			(at 146.05 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.0795)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Base Shield v2:4P-2.0"
+			(at 148.59 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "166c84cd-b3ad-4ecc-936d-54ff5ccb5e55")
+		)
+		(pin "2"
+			(uuid "c4bfbcdd-f864-48aa-a932-73d935fa809a")
+		)
+		(pin "3"
+			(uuid "3f607528-443d-4a21-946f-62dab210a275")
+		)
+		(pin "4"
+			(uuid "78c3f28e-9a44-4a2c-af5b-de9e4385748f")
+		)
+		(instances
+			(project "Base Shield v2"
+				(path "/9af0f858-c06b-46f5-ae9d-350ec3bc2c0d"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
