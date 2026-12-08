@@ -1,6 +1,6 @@
 # Custom Grove Shield
 
-Ceci est un shield custom pour Arduino uno. Les pins ont été redirigés pour que : 
+Ceci est un shield custom pour Arduino uno Q. Les pins ont été redirigés pour que : 
 - 6 ports utilisent chacun 2 pins I/O 
 - 4 ports utilisent chacun 1 pin I/O
 - 2 ports utilisent chacun 1 pin analogique
