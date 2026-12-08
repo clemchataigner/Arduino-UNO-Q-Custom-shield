@@ -9,11 +9,11 @@ Ceci est un shield custom pour Arduino uno. Les pins ont été redirigés pour q
 
 ## Aperçu carte
 
-# Version Simple :
+### Version Simple :
 ![Dessus](images/VS_dessus.png)
 ![Dessous](images/VS_dessous.png)
 
-# Version GEII :
+### Version GEII :
 ![Dessus](images/GEII_dessus.png)
 ![Dessous](images/GEII_dessous.png)
 
