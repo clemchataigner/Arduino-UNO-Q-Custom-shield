@@ -10,12 +10,12 @@ Ceci est un shield custom pour Arduino uno. Les pins ont été redirigés pour q
 ## Aperçu carte
 
 Version Simple :
-![Dessus](images/GEII_dessus.png)
-![Dessous](images/GEII_dessous.png)
-
-Version GEII :
 ![Dessus](images/VS_dessus.png)
 ![Dessous](images/VS_dessous.png)
+
+Version GEII :
+![Dessus](images/GEII_dessus.png)
+![Dessous](images/GEII_dessous.png)
 
 ## Présentation
 
@@ -28,28 +28,26 @@ Il a donc été nécessaire de modifer le shield officiel pour l'adapter au proj
 
 - Tension d'alimentation : 3,3 ou 5V
 - Entrées / sorties : les mêmes que le shield officiel
-- Dimensions de la carte : 10.0
+- Dimensions de la carte : X.X
 
 ## Contenu du dépôt
 
 ```
-├── nom-du-projet.kicad_pro   Fichier projet KiCad
-├── nom-du-projet.kicad_sch   Schéma électrique
-├── nom-du-projet.kicad_pcb   Routage du circuit imprimé
-├── libs/                     Bibliothèques de symboles et d'empreintes
-├── fabrication/              Fichiers Gerber / liste de composants (BOM)
-└── images/                   Captures du schéma, du PCB et du montage
+├── adapté_GEII               Fichier projet KiCad pour GEII
+├── images                    Contients les visualisations 3D du PCB
+├── version_simple            Fichier projet KiCad
+└── README.md                 
 ```
 
 ## Ouvrir le projet
 
-1. Installer [KiCad](https://www.kicad.org/) (version X.X ou supérieure).
+1. Installer [KiCad](https://www.kicad.org/) (version 10.0 ou supérieure).
 2. Cloner le dépôt ou télécharger l'archive ZIP.
 3. Ouvrir un des fichiers `Base Shield v2.kicad_pro` selon votre besoin.
 
 ## Résultats / tests
 
-`Mesures effectuées, validation du fonctionnement, limites connues.`
+`Aucunes mesures ou validations effectuées pour le moment.`
 
 ## Auteur
 
