@@ -47,7 +47,3 @@ Il a donc été nécessaire de modifer le shield officiel pour l'adapter au proj
 
 Clément Chataigner, [LinkedIn](https://www.linkedin.com/in/clement-chataigner/) · [GitHub](https://github.com/clemchataigner)  
 Jérémy (technicien GEII) pour la version adaptée à la fabrication par le département GEII de Gradignan.
-
-## Licence
-
-Préciser la licence (par exemple MIT ou CC BY-NC-SA 4.0), ou « Tous droits réservés ».
