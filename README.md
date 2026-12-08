@@ -1,19 +1,23 @@
-# Nom du projet
+# Custom Grove Shield
 
-Une phrase qui explique ce que fait le circuit et à quoi il sert.
+Ceci est un shield custom pour Arduino uno. Les pins ont été redirigés pour que : 
+- 6 ports utilisent chacun 2 pins I/O 
+- 4 ports utilisent chacun 1 pin I/O
+- 2 ports utilisent chacun 1 pin analogique
+- 3 ports sont IIC 
+- 1 port soir UART
 
 ![Aperçu de la carte](images/apercu.png)
 
 ## Présentation
 
-Contexte du projet (cadre BUT, projet perso, etc.), objectif et principe de fonctionnement en 3-4 lignes.
+La création de ce shield intervient dans le cadre d'un projet de BUT3 - Mesures Physiques. Dans ce projet visant à améliorer une réplique 1:4 du rover persévérence, mon équipe à été amenée à utiliser une carte Arduino UNO Q. Hors le shield officiel de SeedStudio comporte des pins redondant sur tout ses ports. Il a donc été nécessaire de modifer le shield officiel pour l'adapter au projet. 
 
 ## Caractéristiques
 
-- Tension d'alimentation : …
-- Composants principaux : …
-- Entrées / sorties : …
-- Dimensions de la carte : …
+- Tension d'alimentation : 3,3 ou 5V
+- Entrées / sorties : les mêmes que le shield officiel
+- Dimensions de la carte : 10.0
 
 ## Contenu du dépôt
 
@@ -30,19 +34,16 @@ Contexte du projet (cadre BUT, projet perso, etc.), objectif et principe de fonc
 
 1. Installer [KiCad](https://www.kicad.org/) (version X.X ou supérieure).
 2. Cloner le dépôt ou télécharger l'archive ZIP.
-3. Ouvrir le fichier `nom-du-projet.kicad_pro`.
-
-## Fabrication
-
-Les fichiers Gerber se trouvent dans `fabrication/`. Ils peuvent être envoyés tels quels à un fabricant de PCB. La liste des composants (BOM) est fournie au format CSV.
+3. Ouvrir un des fichiers `Base Shield v2.kicad_pro` selon votre besoin.
 
 ## Résultats / tests
 
-Mesures effectuées, validation du fonctionnement, limites connues.
+`Mesures effectuées, validation du fonctionnement, limites connues.`
 
 ## Auteur
 
-Prénom Nom, [LinkedIn](lien) · [GitHub](lien)
+Clément Chataigner, [LinkedIn](https://www.linkedin.com/in/clement-chataigner/) · [GitHub](https://github.com/clemchataigner)
+Jérémy (technicien GEII) pour la version adaptée à la fabrication par le département GEII de Gradignan.
 
 ## Licence
 
