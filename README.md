@@ -50,4 +50,4 @@ Il a donc été nécessaire de modifer le shield officiel pour l'adapter au proj
 ## Auteur
 
 Clément Chataigner, [LinkedIn](https://www.linkedin.com/in/clement-chataigner/) · [GitHub](https://github.com/clemchataigner)  
-Jérémy (technicien GEII) pour la version adaptée à la fabrication par le département GEII de Gradignan.
+Jérémy Lindois (technicien GEII) pour la version adaptée à la fabrication par le département GEII de Gradignan.
